@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Aeonik;
+}
+
+.navbar {
+    background-color: #303030;
+    /*noi dung nam ngang*/
+    display: flex;
+    /*khoang cach dau va cuoi*/
+    justify-content: space-between;
+    /*khoang cach tren duoi*/
+    padding: 20px 100px;
+}
+
+.logo {
+    display: flex;
+    /*khoang cach*/
+    gap: 10px;
+}
+
+.logo h1 {
+    color: white;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu a:last-child {
+    /*dong khung cho the Join Clubwebers*/
+    border: 1px solid white;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+.hero h1 {
+    font-size: 65px;
+}
+
+.hero p {
+    font-size: 15px;
+}
+
+.hero-container {
+    /* noi dung nam ngang */
+    display: flex;
+    /* canh giua theo truc phu */
+    align-items: center;
+    /* can chinh noi dung theo cot */
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    width: 60%;
+}
+
+.hero {
+    background-color: #303030;
+    color: white;
+    height: 400px;
+    display: flex;
+    /* canh giua theo truc phu */
+    align-items: center;
+    /* can chinh noi dung theo cot */
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.body-container {
+    background-color: #303030;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 700px;
+}
+
+.body-container img {
+    border-radius: 10px;
+    width: 900px;
+    height: 450px;
+}
+
+.body-action {
+    margin-top: 150px;
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.hero-container span {
+    font-size: 65px;
+    color: blue;
+}
+
+
+/* @media (max-with: 700px) {
+    .logo h1 {
+        color: red;
+    }
+    .navbar {
+        justify-content: space-between;
+    }
+} */
+
+.body-action h3 {
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.body-action span {
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.btn-start {
+    padding: 8px 16px;
+    background-color: #3776ed;
+    border: none;
+    color: white;
+}
+
+.btn-featured {
+    padding: 8px 16px;
+    background-color: black;
+    color: white;
+    border: none;
+    border: 1px solid white;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+@media screen and (max-width: 796px) {
+    .menu {
+        display: none;
+    }
+    .logo h1 {
+        color: red;
+    }
+    .navbar {
+        justify-content: space-between;
+    }
+    .hero-container h1 {
+        justify-content: space-between;
+        font-size: 15px;
+    }
+    .hero-container span {
+        font-size: 15px;
+        color: blue;
+    }
+    .body-container {
+        background-color: #303030;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        height: 80%;
+    }
+    .body-container img {
+        border-radius: 10px;
+        width: 400px;
+        height: 200%;
+    }
+    .body-action {
+        margin-top: 150px;
+        font-size: 15;
+        color: white;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    .btn-featured {
+        display: block;
+        display: flex;
+        margin-left: 0px;
+        justify-content: center;
+    }
+    .body-action h3 {
+        font-size: 20px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    .body-action span {
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+}
